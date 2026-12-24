@@ -34,22 +34,16 @@
 
 ## Awards
 
-* **대상(과학기술정보통신부장관상) |** 2026 한이음 드림업 `26.11.27`
-  * [ReMory](https://github.com/26-HS092)(AI·BE) - 치매 어르신 돌봄 AI 인형·앱(프로그램 저작권 등록 완료)
-* **최우수상(제주대학교AI융합원장상) |** 2026 초거대 AI 산학브릿지 디자인 성과공유회 `26.12.23`
-  * [JBOB](https://github.com/Azik-JJJfour)(AI·Infra) - 제주대 학식 실시간 품절·메뉴 알림 웹·MCP 서비스([운영 중](https://www.jbob.site))
-* **장려상(제주대학교) |** 2026 지역문제해결 리빙랩 경진대회 `26.11.13`
-  * [AI 기상 예보 기반 제주 전기차 충전 할인일 제안](https://github.com/2sseul/jeju-ev-netzero)(AI)
-* **우수상(한국지능정보사회진흥원장상) |** 2025 월드프렌즈코리아 IT봉사단 성과보고대회 `25.11.28`
-  * [WFK IT 교육봉사 활동영상 성과보고](https://github.com/2sseul/WFK_ICT_Megobrebi)
-* **장려상(제주산학융합원장상) |** 2025 호남IS해커톤 `25.08.22`
-  * [MOYA](https://github.com/wang-bang-gang)(Infra·BE) - 제주 다국어 도슨트 관광 서비스
-* **최우수상(제주산학융합원장상) |** 2025 하계 글로벌 IT 실무캠프 `25.07.12`
-  * [제주도 부동산 실거래가 분석 및 예측 프로젝트](https://github.com/2sseul/jeju_real_estate_project)(ML)
-* **우수상(제주대학교산학협력단장상) |** 제주대학교 캡스톤 디자인 경진대회 `25.06.05`
-  * [SmithSEE](https://github.com/SmithSEE)(Data·AI) - 스미싱 문자 탐지 서비스
-* **우수상(삼성전자주식회사) |** 삼성청년SW아카데미 8기 특화프로젝트 `23.04.07`
-  * [Cookscape](https://github.com/2sseul/Cookscape)(Client·FE) - 4:1 비대칭 서바이벌 술래잡기 게임
+| 수상 | 대회 | 프로젝트 | 날짜 |
+| :-- | :-- | :-- | :-- |
+| **대상**<br/><sub>과학기술정보통신부장관상</sub> | 2026 한이음 드림업 | **[ReMory](https://github.com/26-HS092)** (AI·BE)<br/><sub>치매 어르신 돌봄 AI 인형·앱(프로그램 저작권 등록 완료)</sub> | `26.11.27` |
+| **최우수상**<br/><sub>제주대학교AI융합원장상</sub> | 2026 초거대 AI 산학브릿지 디자인 성과공유회 | **[JBOB](https://github.com/Azik-JJJfour)** (AI·Infra)<br/><sub>제주대 학식 실시간 품절·메뉴 알림 웹·MCP 서비스([운영 중](https://www.jbob.site))</sub> | `26.12.23` |
+| **장려상**<br/><sub>제주대학교</sub> | 2026 지역문제해결 리빙랩 경진대회 | **[AI 기상 예보 기반 제주 전기차 충전 할인일 제안](https://github.com/2sseul/jeju-ev-netzero)** (AI) | `26.11.13` |
+| **우수상**<br/><sub>한국지능정보사회진흥원장상</sub> | 2025 월드프렌즈코리아 IT봉사단 성과보고대회 | **[WFK IT 교육봉사 활동영상 성과보고](https://github.com/2sseul/WFK_ICT_Megobrebi)** | `25.11.28` |
+| **장려상**<br/><sub>제주산학융합원장상</sub> | 2025 호남IS해커톤 | **[MOYA](https://github.com/wang-bang-gang)** (Infra·BE)<br/><sub>제주 다국어 도슨트 관광 서비스</sub> | `25.08.22` |
+| **최우수상**<br/><sub>제주산학융합원장상</sub> | 2025 하계 글로벌 IT 실무캠프 | **[제주도 부동산 실거래가 분석 및 예측 프로젝트](https://github.com/2sseul/jeju_real_estate_project)** (ML) | `25.07.12` |
+| **우수상**<br/><sub>제주대학교산학협력단장상</sub> | 제주대학교 캡스톤 디자인 경진대회 | **[SmithSEE](https://github.com/SmithSEE)** (Data·AI)<br/><sub>스미싱 문자 탐지 서비스</sub> | `25.06.05` |
+| **우수상**<br/><sub>삼성전자주식회사</sub> | 삼성청년SW아카데미 8기 특화프로젝트 | **[Cookscape](https://github.com/2sseul/Cookscape)** (Client·FE)<br/><sub>4:1 비대칭 서바이벌 술래잡기 게임</sub> | `23.04.07` |
 
 ## Training
 
@@ -60,22 +54,23 @@
 
 ## Activities
 
-* **대표 · 백엔드 운영진** @개발연합동아리 [멋쟁이사자처럼 대학 JNU 14기](https://github.com/likelion-jejunu) `26.02 - 26.12`
+* **대표 · 백엔드 운영진** @개발연합동아리 [멋쟁이사자처럼 대학 JNU 14기](https://github.com/likelion-jejunu) `26.02.04 - 26.12.24`
   * Java Spring Boot 기반 백엔드 세션 8회 기획·운영 및 동아리 활동 총괄
-* **AI 담당** @창업동아리 [아드레달린](https://github.com/picasso-adredaline) `26.03 - 26.12`
-  * AI 모델과 오일러 경로 알고리즘을 활용한 이미지의 GPS 아트용 벡터화 기능 개발
-* **SW 교육봉사** @(사)코드클럽한국위원회 · 코드클럽 찾아가는 SW교육기부단 `25.04 - 25.06`
+* **AI 담당** @창업동아리 아드레달린 `26.03 - 26.12`
+  * [피카소](https://github.com/picasso-adredaline)(AI) - GPS 아트 러닝 앱, AI 모델과 오일러 경로 알고리즘을 활용한 이미지 벡터화 기능 개발
+* **리모트 인턴십
+* **SW 교육봉사** @(사)코드클럽한국위원회 · 코드클럽 찾아가는 SW교육기부단 `25.04.12 - 25.07.06`
   * 초등학생 대상 SW 교육봉사 (30h)
-* **백엔드 미르미** @개발연합동아리 [구름톤 유니브 4기](https://github.com/9oormthon-univ) `25.03 - 25.09`
+* **백엔드 미르미** @개발연합동아리 [구름톤 유니브 4기](https://github.com/9oormthon-univ) `25.03.10 - 25.09.20`
   * 백엔드 스터디 및 해커톤 참여 · [PinGrow](https://github.com/Pingrow) 디자인·백엔드 개발
 
-## Global Experience
+## Global
 
 * **🇺🇸 2026 한이음 드림업 해외연수** `27.01.04 - 27.01.15`
   * CES 2027 참관 및 글로벌 ICT 기업·대학 방문
 * **🇻🇳 [Global Co-Lab Net-Zero Hackathon 2026](https://stopwater47.github.io/colab-hackathon-2026/)** @JNUxVKU `26.12.25 - 26.12.31`
   * [ReCircle](https://github.com/jnuxvku)(BE) - 다낭 내 재활용품 매칭 플랫폼
-* **🇬🇪 월드프렌즈코리아(WFK) IT봉사단** @한국지능정보사회진흥원(NIA) `25.07 - 25.08`
+* **🇬🇪 월드프렌즈코리아(WFK) IT봉사단** @한국지능정보사회진흥원(NIA) `25.07.25 - 25.08.17`
   * 조지아 현지 학생 대상 IT 교육봉사 · AI 교육 담당 (105h)
 
 ## Education
