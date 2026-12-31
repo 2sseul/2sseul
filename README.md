@@ -37,6 +37,7 @@
 | 수상 | 대회 | 프로젝트 | 날짜 |
 | :-- | :-- | :-- | :-- |
 | **대상**<br/><sub>과학기술정보통신부장관상</sub> | 2026 한이음 드림업 | **[ReMory](https://github.com/26-HS092)** (AI·BE)<br/><sub>치매 어르신 돌봄 AI 인형·앱(프로그램 저작권 등록 완료)</sub> | `26.11.27` |
+| **최우수상**<br/><sub>VKU(한베정보통신기술대학교)</sub> | [Global Net-Zero AI Co-Lab Hackathon 2026](https://stopwater47.github.io/colab-hackathon-2026/#/awards) | **[ReCircle](https://github.com/jnuxvku)** (BE)<br/><sub>다낭 재활용품 AI 분류·수거자 매칭 웹앱([성과공유집](https://dhyang-paris23.github.io/colab-book-2026/#p=24))</sub> | `26.12.29` |
 | **최우수상**<br/><sub>제주대학교AI융합원장상</sub> | 2026 초거대 AI 산학브릿지 디자인 성과공유회 | **[JBOB](https://github.com/Azik-JJJfour)** (AI·Infra)<br/><sub>제주대 학식 실시간 품절·메뉴 알림 웹·MCP 서비스([운영 중](https://www.jbob.site))</sub> | `26.12.23` |
 | **장려상**<br/><sub>제주대학교</sub> | 2026 지역문제해결 리빙랩 경진대회 | **[AI 기상 예보 기반 제주 전기차 충전 할인일 제안](https://github.com/2sseul/jeju-ev-netzero)** (AI) | `26.11.13` |
 | **우수상**<br/><sub>한국지능정보사회진흥원장상</sub> | 2025 월드프렌즈코리아 IT봉사단 성과보고대회 | **[WFK IT 교육봉사 활동영상 성과보고](https://github.com/2sseul/WFK_ICT_Megobrebi)** | `25.11.28` |
