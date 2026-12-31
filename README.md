@@ -70,8 +70,8 @@
 
 * **🇺🇸 2026 한이음 드림업 해외연수** `27.01.04 - 27.01.15`
   * CES 2027 참관 및 글로벌 ICT 기업·대학 방문
-* **🇻🇳 [Global Co-Lab Net-Zero Hackathon 2026](https://stopwater47.github.io/colab-hackathon-2026/)** @JNUxVKU `26.12.04 - 26.12.31`
-  * [ReCircle](https://github.com/jnuxvku)(BE) - 다낭 내 재활용품 매칭 플랫폼
+* **🇻🇳 [Global Co-Lab Net-Zero Hackathon 2026](https://stopwater47.github.io/colab-hackathon-2026/)** @JNUxVKU `26.12.04 - 26.12.29`
+  * 베트남 VKU 학생들과 4인 팀으로 다낭 현지 문제 해결 서비스 기획 및 개발 · 백엔드 담당
 * **🇬🇪 월드프렌즈코리아(WFK) IT봉사단** @한국지능정보사회진흥원(NIA) `25.07.25 - 25.08.17`
   * 조지아 현지 학생 대상 IT 교육봉사 · AI 교육 담당 (105h)
 
